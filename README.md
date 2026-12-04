@@ -1,6 +1,6 @@
 ## Hi there 👋 I'm Nathan Yao  
 
-🎓 **Carnegie Mellon University** — B.S. in Computer Science (Expected May 2027)  
+🎓 **Carnegie Mellon University** — B.S. in Computer Science (Expected May 2028)  
 🏅 **United States of America Computing Olympiad (USACO) Gold**  
 📍 Based in Pittsburgh, PA | 🌐 [LinkedIn](https://www.linkedin.com/in/nathandyao) | 💻 [GitHub](https://github.com/nathandyao)  
 
